@@ -32,7 +32,7 @@ Zákon tvorí úvodné ustanovenie a päť hláv; piata hlava (§ 21 a § 22) sa
 
 ## Výkladové poznámky
 
-Niektoré poznámky pod čiarou odkazujú na predpisy v podobe, v akej boli uvedené pri prijatí príslušnej úpravy (napríklad poznámky [2], [2b] a [5]). Poznámky pod čiarou nie sú normatívnou súčasťou textu zákona, preto je pri aplikácii potrebné overiť, ktorý predpis je v danom čase účinný. Zákon tiež používa rozdielne označenie bezpečnostného orgánu vlády: v § 3 hovorí o Rade obrany štátu, v § 11 ods. 6 o predsedovi Bezpečnostnej rady Slovenskej republiky.
+Niektoré poznámky pod čiarou odkazujú na predpisy v podobe, v akej boli uvedené pri prijatí príslušnej úpravy (napríklad poznámky [2], [2b] a [5]). Poznámky pod čiarou nie sú normatívnou súčasťou textu zákona, preto je pri aplikácii potrebné overiť, ktorý predpis je v danom čase účinný. Zákon tiež používa rozdielne označenie kolektívneho bezpečnostného orgánu: v § 3 hovorí o Rade obrany štátu, v § 11 ods. 6 o predsedovi Bezpečnostnej rady Slovenskej republiky.
 
 ## Metóda
 
