@@ -15,7 +15,7 @@ Komentár vykladá znenie zákona účinné od **15. 7. 2024** (verzia Slov-Lexu
 
 ## Systematika zákona
 
-Zákon tvorí úvodné ustanovenie a päť hláv; piata hlava (§ 21 a § 22) sa v komentovanom znení nenachádza a poznámka pod čiarou [4] zostala v zdroji bez odkazu v texte.
+Zákon tvorí úvodné ustanovenie a hlavy označené ako prvá až šiesta; piata hlava (§ 21 a § 22) sa v komentovanom znení nenachádza, takže text obsahuje päť hláv a poznámka pod čiarou [4] zostala v zdroji bez odkazu v texte.
 
 - **Úvodné ustanovenia (§ 1):** zriadenie, právna povaha, viazanosť právom, medzinárodná spolupráca, hranice zásahov do základných práv, technické a dopravné prostriedky.
 - **Prvá hlava — Úlohy, organizácia a kontrola informačnej služby (§ 2 – § 6):** katalóg úloh a pravidlá poskytovania informácií (§ 2), riaditeľ, Rada obrany štátu a vláda (§ 3), informačné povinnosti riaditeľa (§ 4), parlamentná kontrola osobitným kontrolným orgánom (§ 5 a § 6).
